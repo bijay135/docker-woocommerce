@@ -8,7 +8,7 @@ RUN curl -sSLf https://github.com/mlocati/docker-php-extension-installer/release
  && install-php-extensions mysqli gd imagick \
 \
 # Install required system packages
- && apt-get update && apt-get install --no-install-recommends -y unzip \
+ && apt-get update && apt-get install --no-install-recommends -y unzip git \
 \
 # Install wp cli
  && curl -sSLf https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli-nightly.phar \
