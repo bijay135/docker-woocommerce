@@ -1,15 +1,19 @@
 # Woocommerce environment under docker
 - Composer based setup with seperated content / config from standard core
 ```
+├── .....                     # Other files / folders
 ├── content                   # Wordpress content dir
 │   ├── mu-plugins
 │   ├── plugins
 │   ├── themes
-│   └── uploads
+│   ├── uploads
+│   └── .....
 ├── core                      # Wordpress core
 ├── vendor                    # Composer dependencies
 ├── composer.json             # Composer config
-└── wp-config.php             # Wordpress config
+├── composer.lock             # Composer lock
+├── wp-config.php             # Wordpress config
+└── .....
 ```
 
 # Pre-Requistics
