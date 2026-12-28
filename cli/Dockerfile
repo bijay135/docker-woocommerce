@@ -5,13 +5,13 @@ RUN curl -sSLf https://github.com/mlocati/docker-php-extension-installer/release
     -o /usr/local/bin/install-php-extensions && chmod +x /usr/local/bin/install-php-extensions \
 \
 # Install required php extensions
- && install-php-extensions mysqli gd imagick \
+ && install-php-extensions mysqli zip gd imagick \
 \
 # Install required system packages
  && apt-get update && apt-get install --no-install-recommends -y unzip git \
 \
 # Install wp cli
- && curl -sSLf https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli-nightly.phar \
+ && curl -sSLf https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar \
     -o /usr/local/bin/wp && chmod +x /usr/local/bin/wp
 
 # Install composer
